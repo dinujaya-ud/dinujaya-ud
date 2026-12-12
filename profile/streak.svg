@@ -3,14 +3,15 @@
   <desc id="desc">Preview layout for total contributions, current streak, and longest streak. GitHub Actions replaces the dashes with live values.</desc>
   <line x1="300" y1="48" x2="300" y2="190" stroke="#c9d1d9" stroke-width="1.5"/>
   <line x1="600" y1="48" x2="600" y2="190" stroke="#c9d1d9" stroke-width="1.5"/>
-  <text x="150" y="105" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="32" font-weight="700">—</text>
-  <text x="150" y="137" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="16">Total Contributions</text>
-  <text x="150" y="166" text-anchor="middle" fill="#2ac8b2" font-family="Arial, sans-serif" font-size="14">Updates after first run</text>
+  <text x="150" y="105" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="22" font-weight="700">—</text>
+  <text x="150" y="137" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="12">Total Contributions</text>
+  <text x="150" y="166" text-anchor="middle" fill="#2ac8b2" font-family="Arial, sans-serif" font-size="10">Updates after first run</text>
   <circle cx="450" cy="104" r="43" fill="none" stroke="#79a9ff" stroke-width="5"/>
-  <text x="450" y="114" text-anchor="middle" fill="#c792ea" font-family="Arial, sans-serif" font-size="29" font-weight="700">—</text>
-  <text x="450" y="172" text-anchor="middle" fill="#c792ea" font-family="Arial, sans-serif" font-size="16" font-weight="700">Current Streak</text>
-  <text x="750" y="105" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="32" font-weight="700">—</text>
-  <text x="750" y="137" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="16">Longest Streak</text>
-  <text x="750" y="166" text-anchor="middle" fill="#2ac8b2" font-family="Arial, sans-serif" font-size="14">Updates after first run</text>
+  <text x="450" y="114" text-anchor="middle" fill="#c792ea" font-family="Arial, sans-serif" font-size="22" font-weight="700">—</text>
+  <text x="450" y="172" text-anchor="middle" fill="#c792ea" font-family="Arial, sans-serif" font-size="12" font-weight="700">Current Streak</text>
+  <text x="750" y="105" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="22" font-weight="700">—</text>
+  <text x="750" y="137" text-anchor="middle" fill="#79a9ff" font-family="Arial, sans-serif" font-size="12">Longest Streak</text>
+  <text x="750" y="166" text-anchor="middle" fill="#2ac8b2" font-family="Arial, sans-serif" font-size="10">Updates after first run</text>
 </svg>
+
 

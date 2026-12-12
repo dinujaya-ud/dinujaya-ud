@@ -28,10 +28,23 @@ jobs:
       - name: Generate contribution streak card
         uses: zients/github-readme-streak-stats@v2
         with:
-          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&disable_animations=true
+          options: user=${{ github.repository_owner }}&theme=tokyonight&background=transparent&hide_border=true&disable_animations=true
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Reduce streak card text size
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+
+          card = Path("profile/streak.svg")
+          svg = card.read_text(encoding="utf-8")
+          sizes = {"34": "26", "28": "22", "14": "11", "12": "10", "10": "9"}
+          pattern = re.compile(r"""(font-size\s*(?:=|:)\s*)(["']?)(\d+(?:\.\d+)?)(px)\2""")
+          svg = pattern.sub(lambda m: m.group(1) + m.group(2) + sizes.get(m.group(3), m.group(3)) + m.group(4) + m.group(2), svg)
+          card.write_text(svg, encoding="utf-8")
+          PY
       - name: Commit updated card
         run: |
           git add profile/streak.svg profile/github-contribution-grid-snake.svg profile/github-contribution-grid-snake-dark.svg
@@ -43,6 +56,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update GitHub profile stats"
           git push
+
+
+
 
 
 

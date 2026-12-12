@@ -30,8 +30,9 @@ dinujaya@kali:~$ cat about.txt
 <div align="center">
   <img src="./profile/streak.svg" alt="GitHub contribution totals, current streak, and longest streak" width="80%">
   <br>
-  <strong>💪 Committed to daily growth and continuous learning!</strong>
+  <small><strong>💪 Committed to daily growth and continuous learning!</strong></small>
 </div>
+
 
 
 
