@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub streak stats will appear after the first workflow run</title>
+  <desc id="desc">Placeholder card for total contributions, current streak, and longest streak. GitHub Actions will replace this file with live values.</desc>
+  <rect x="1" y="1" width="898" height="248" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="450" y="42" text-anchor="middle" fill="#ff334f" font-family="Arial, sans-serif" font-size="22" font-weight="700">🔥 Streak Stats — Consistency Is Key!</text>
+  <line x1="300" y1="76" x2="300" y2="188" stroke="#30363d"/>
+  <line x1="600" y1="76" x2="600" y2="188" stroke="#30363d"/>
+  <text x="150" y="125" text-anchor="middle" fill="#e6edf3" font-family="Arial, sans-serif" font-size="38" font-weight="700">—</text>
+  <text x="150" y="157" text-anchor="middle" fill="#8b949e" font-family="Arial, sans-serif" font-size="16">Total Contributions</text>
+  <circle cx="450" cy="125" r="47" fill="none" stroke="#ff334f" stroke-width="6"/>
+  <text x="450" y="137" text-anchor="middle" fill="#ff334f" font-family="Arial, sans-serif" font-size="34" font-weight="700">—</text>
+  <text x="450" y="190" text-anchor="middle" fill="#e6edf3" font-family="Arial, sans-serif" font-size="16" font-weight="700">Current Streak</text>
+  <text x="750" y="125" text-anchor="middle" fill="#e6edf3" font-family="Arial, sans-serif" font-size="38" font-weight="700">—</text>
+  <text x="750" y="157" text-anchor="middle" fill="#8b949e" font-family="Arial, sans-serif" font-size="16">Longest Streak</text>
+  <text x="450" y="228" text-anchor="middle" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">Live values appear here after the first GitHub Actions run</text>
+</svg>
