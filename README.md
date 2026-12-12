@@ -19,10 +19,19 @@ dinujaya@kali:~$ cat about.txt
 ```
 ---
 
-## 🔥 Streak Stats — Consistency Is Key!
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg">
+    <img src="./profile/github-contribution-grid-snake.svg" alt="Animated snake moving across my GitHub contribution graph" width="100%">
+  </picture>
+</div>
+<h3 align="center">🔥 Streak Stats - Consistency is Key!</h3>
 
 <div align="center">
-  <img src="./profile/streak.svg" alt="GitHub contribution totals, current streak, and longest streak" width="100%">
+  <img src="./profile/streak.svg" alt="GitHub contribution totals, current streak, and longest streak" width="80%">
   <br>
   <strong>💪 Committed to daily growth and continuous learning!</strong>
 </div>
+
+
+

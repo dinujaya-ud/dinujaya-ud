@@ -1,6 +1,8 @@
 name: Update streak stats
 
 on:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 3 * * *"
   workflow_dispatch:
@@ -14,22 +16,36 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v6
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            profile/github-contribution-grid-snake.svg
+            profile/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Generate contribution streak card
         uses: zients/github-readme-streak-stats@v2
         with:
-          options: user=${{ github.repository_owner }}&theme=transparent&background=transparent&border=30363d&stroke=30363d&ring=ff334f&fire=ff334f&currStreakNum=ff334f&sideNums=e6edf3&currStreakLabel=ff334f&sideLabels=e6edf3&dates=8b949e&disable_animations=true
+          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&disable_animations=true
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit updated card
         run: |
-          git add profile/streak.svg
-          if git diff --cached --quiet -- profile/streak.svg; then
-            echo "Streak card is already up to date."
+          git add profile/streak.svg profile/github-contribution-grid-snake.svg profile/github-contribution-grid-snake-dark.svg
+          if git diff --cached --quiet; then
+            echo "Profile stats are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update GitHub streak stats"
+          git commit -m "Update GitHub profile stats"
           git push
+
+
+
+
+
+
