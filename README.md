@@ -2,6 +2,17 @@
   <img src="./profile/intro-header.svg" alt="Hi there, I'm Dinujaya Weerasooriya" width="100%">
 </div>
 
+<div align="center">
+<pre align="center">
+╔══════════════════════════════════════════════════════════════╗
+║  Full-Stack Developer • DevOps + Cloud • Offensive Security  ║
+╚══════════════════════════════════════════════════════════════╝
+</pre>
+</div>
+
+
+## 🎯 Current Focus
+
 ```bash
 dinujaya@kali:~$ cat about.txt
 
@@ -11,7 +22,9 @@ dinujaya@kali:~$ cat about.txt
  ask_me_about:       "React", "Laravel", "AWS", "Docker", "CI/CD", "Penetration Testing",
  fun_fact:           "GUI is for tourists. I live in /bin/bash."
 ```
----
+
+
+## 📊 Contribution Activity
 
 <div align="center">
   <picture>
@@ -26,6 +39,8 @@ dinujaya@kali:~$ cat about.txt
   <br>
   <small><strong>💪 Committed to daily growth and continuous learning!</strong></small>
 </div>
+
+
 
 
 
