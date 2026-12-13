@@ -1,11 +1,5 @@
-# 👋 Hi, I'm Dinujaya Weerasooriya
-
 <div align="center">
-<pre>
-╔══════════════════════════════════════════════════════════════════╗
-║  Full-Stack Developer  |  Cloud + DevOps  |  Offensive Security  ║
-╚══════════════════════════════════════════════════════════════════╝
-</pre>
+  <img src="./profile/intro-header.svg" alt="Hi there, I'm Dinujaya Weerasooriya" width="100%">
 </div>
 
 ```bash
@@ -32,6 +26,10 @@ dinujaya@kali:~$ cat about.txt
   <br>
   <small><strong>💪 Committed to daily growth and continuous learning!</strong></small>
 </div>
+
+
+
+
 
 
 
